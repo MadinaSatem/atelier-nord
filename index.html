@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATELIER NORD — студия дизайна интерьеров</title>
+  <meta name="description" content="Студия ATELIER NORD создаёт современные интерьеры квартир и домов: дизайн-проект, комплектация, авторский надзор и консультации.">
+  <meta name="theme-color" content="#f4f0e8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="ATELIER NORD">
+  <meta property="og:title" content="ATELIER NORD — студия дизайна интерьеров">
+  <meta property="og:description" content="Современные интерьеры, в которых эстетика встречается с функциональностью.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2326282a' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%23f4f0e8' stroke-width='2.5' d='M10 23V9l12 14V9'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Класс js включает мобильное меню; без JavaScript навигация видна всегда -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- 1. Header -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="ATELIER NORD, в начало страницы">
+        <span class="brand__name">ATELIER NORD</span>
+        <span class="brand__caption">INTERIOR DESIGN STUDIO</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a href="#about">О студии</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#portfolio">Портфолио</a></li>
+          <li><a href="#process">Этапы работы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <a class="button site-nav__cta" href="#request">Обсудить проект</a>
+      </nav>
+
+      <a class="button button--small site-header__cta" href="#request">Обсудить проект</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__label">Меню</span>
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!--
+      КАК ЗАМЕНИТЬ ЗАГЛУШКУ НА ФОТОГРАФИЮ
+      Внутри каждого <figure class="media"> лежит закомментированный <img>.
+      Раскомментируйте его и удалите соседний <div class="media__placeholder">.
+      Пропорции и кадрирование уже заданы в CSS.
+    -->
+
+    <!-- 2. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container grid hero__grid">
+        <h1 class="hero__title" id="hero-title">Пространство, <br>где хочется быть</h1>
+
+        <div class="hero__intro">
+          <p class="lead">Создаём современные интерьеры, в которых эстетика встречается с&nbsp;функциональностью. Продумываем каждую деталь&nbsp;— от&nbsp;планировки до&nbsp;последнего акцента.</p>
+          <a class="button" href="#request">Обсудить проект</a>
+        </div>
+
+        <figure class="media media--hero hero__media">
+          <!-- <img src="assets/images/hero.jpg" width="1800" height="1200" alt="Светлая гостиная с окном в пол и низким диваном" fetchpriority="high"> -->
+          <div class="media__placeholder" role="img" aria-label="Заглушка: главное изображение проекта">
+            <svg class="drawing" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <path class="d-floor" d="M0 656h1200v144H0z"/>
+              <path class="d-light" d="M690 170h230l90 330H780z"/>
+              <path class="d-light d-line" d="M120 96h430v560H120z"/>
+              <path class="d-line" d="M263 96v560M407 96v560M120 220h430"/>
+              <path class="d-tone d-line" d="M550 80h70v576h-70z"/>
+              <path class="d-line" d="M567 80v576M585 80v576M602 80v576M90 80h560"/>
+              <path class="d-light" d="M120 656h430l110 144H230z"/>
+              <path class="d-line" d="M860 0v226"/>
+              <path class="d-dark" d="M790 290a70 64 0 0 1 140 0z"/>
+              <path class="d-paper d-line" d="M690 478h400v100H690z"/>
+              <path class="d-line" d="M890 478v72"/>
+              <path class="d-paper d-line" d="M690 550h400v70H690z"/>
+              <path class="d-paper d-line" d="M654 524h36v110h-36zM1090 524h36v110h-36z"/>
+              <path class="d-line" d="M666 634v22M1114 634v22M690 620h400"/>
+              <path class="d-dark" d="M740 636h210v9H740z"/>
+              <path class="d-line" d="M760 645v55M930 645v55"/>
+              <path class="d-line" d="M0 656h120M620 656h34M1126 656h74"/>
+            </svg>
+            <span class="media__label">Главное изображение проекта</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Краткое представление -->
+    <section class="section intro" aria-labelledby="intro-title">
+      <div class="container grid">
+        <h2 class="intro__title" id="intro-title" data-reveal>Интерьер начинается с&nbsp;понимания того, как вы&nbsp;живёте</h2>
+        <p class="intro__text" data-reveal>Мы создаём индивидуальные пространства. До первых эскизов узнаём, как проходит ваш день, какие привычки важно сохранить и&nbsp;чего не&nbsp;хватает сейчас. Затем соотносим это с&nbsp;архитектурой помещения и&nbsp;вашими пожеланиями.</p>
+
+        <ul class="benefits" data-reveal>
+          <li class="benefits__item">
+            <h3>Индивидуальный подход</h3>
+            <p>Планировка, хранение и&nbsp;свет следуют вашему распорядку, а&nbsp;не&nbsp;готовой схеме.</p>
+          </li>
+          <li class="benefits__item">
+            <h3>Продуманная функциональность</h3>
+            <p>Проверяем проходы, высоты и&nbsp;розетки на&nbsp;чертеже, пока их легко изменить.</p>
+          </li>
+          <li class="benefits__item">
+            <h3>Внимание к&nbsp;деталям</h3>
+            <p>Прорабатываем стыки материалов, примыкания и&nbsp;фурнитуру так&nbsp;же тщательно, как общий замысел.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. О студии -->
+    <section class="section section--line about" id="about" aria-labelledby="about-title">
+      <div class="container grid">
+        <h2 class="about__title" id="about-title" data-reveal>Мы проектируем не&nbsp;просто интерьеры. Мы&nbsp;создаём среду для&nbsp;жизни</h2>
+
+        <figure class="media media--portrait about__media" data-reveal>
+          <!-- <img src="assets/images/founder.jpg" width="1200" height="1500" alt="Основатель студии ATELIER NORD в мастерской" loading="lazy"> -->
+          <div class="media__placeholder" role="img" aria-label="Заглушка: портрет основателя студии">
+            <svg class="drawing" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <path class="d-floor" d="M0 850h800v150H0z"/>
+              <path class="d-light" d="M90 90h250l150 520H240z"/>
+              <path class="d-paper d-line" d="M180 170h190v250H180zM410 170h230v160H410z"/>
+              <path class="d-line" d="M205 200h140v110h-60v80h-80zM285 200v60M205 310h50M435 295v-60l90-45 90 45v60zM500 295v-40h50v40"/>
+              <path class="d-dark" d="M120 570h560v14H120z"/>
+              <path class="d-line" d="M150 584l-20 266M650 584l20 266M144 660h512"/>
+              <path class="d-paper d-line" d="M280 556h220v14H280z"/>
+              <path class="d-line" d="M610 570V430l-90-60M590 570h40"/>
+              <path class="d-dark" d="M535 352l-62 32 26 44z"/>
+              <path class="d-tone d-line" d="M330 700h140v16H330z"/>
+              <path class="d-line" d="M345 716l-22 134M455 716l22 134M334 790h132"/>
+              <path class="d-line" d="M0 850h800"/>
+            </svg>
+            <span class="media__label">Портрет основателя студии</span>
+          </div>
+        </figure>
+
+        <div class="about__text" data-reveal>
+          <p class="lead">Хороший интерьер не&nbsp;требует к&nbsp;себе внимания каждую минуту. В&nbsp;нём удобно готовить завтрак, принимать гостей и&nbsp;оставаться в&nbsp;тишине.</p>
+          <p>Эстетику и&nbsp;функциональность мы решаем одновременно. Красивая линия кухни должна совпасть с&nbsp;рабочей высотой, а&nbsp;чистая стена&nbsp;— скрыть нужный объём хранения. Если вещь хороша только на&nbsp;визуализации, мы ищем другую.</p>
+          <p>Материалы выбираем вживую и&nbsp;смотрим на&nbsp;них при разном освещении. Дерево, камень, лён и&nbsp;штукатурка меняются в&nbsp;течение дня, и&nbsp;этот ход света мы закладываем в&nbsp;проект вместе со&nbsp;сценариями вечернего освещения.</p>
+          <p>Пропорции помещения подсказывают остальное: где оставить воздух, какой высоты сделать дверь, на&nbsp;чём остановить взгляд. Поэтому сначала мы работаем с&nbsp;пространством и&nbsp;только потом&nbsp;— с&nbsp;предметами.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Услуги -->
+    <section class="section section--surface services" id="services" aria-labelledby="services-title">
+      <div class="container grid">
+        <h2 class="services__title" id="services-title" data-reveal>Услуги</h2>
+        <p class="services__text" data-reveal>Можно доверить нам весь путь или подключить студию на&nbsp;одном этапе.</p>
+
+        <ul class="services__list">
+          <li class="service" data-reveal>
+            <h3 class="service__title">Дизайн-проект</h3>
+            <p>Планировочные решения, концепция, визуализация и&nbsp;рабочая документация, по&nbsp;которой строители смогут работать без догадок.</p>
+            <a class="text-link" href="#request" data-service="Дизайн-проект">Обсудить дизайн-проект</a>
+          </li>
+          <li class="service" data-reveal>
+            <h3 class="service__title">Комплектация</h3>
+            <p>Подбор мебели, освещения, отделочных материалов и&nbsp;предметов интерьера в&nbsp;рамках согласованного бюджета.</p>
+            <a class="text-link" href="#request" data-service="Комплектация">Подобрать комплектацию</a>
+          </li>
+          <li class="service" data-reveal>
+            <h3 class="service__title">Авторский надзор</h3>
+            <p>Контроль соответствия реализации утверждённому проекту: выезды на&nbsp;объект и&nbsp;решения по&nbsp;вопросам, которые возникают на&nbsp;стройке.</p>
+            <a class="text-link" href="#request" data-service="Авторский надзор">Узнать о&nbsp;надзоре</a>
+          </li>
+          <li class="service" data-reveal>
+            <h3 class="service__title">Консультация</h3>
+            <p>Профессиональные рекомендации по&nbsp;организации и&nbsp;оформлению пространства, если полный проект вам не&nbsp;нужен.</p>
+            <a class="text-link" href="#request" data-service="Консультация">Запросить консультацию</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Портфолио -->
+    <section class="section portfolio" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <h2 class="portfolio__title" id="portfolio-title" data-reveal>Пространства с&nbsp;характером</h2>
+
+        <article class="project project--left grid" data-reveal>
+          <figure class="media media--landscape project__media">
+            <picture>
+              <source type="image/webp"
+                srcset="assets/images/gavan-640.webp 640w,
+                        assets/images/gavan.webp 960w,
+                        assets/images/gavan-1400.webp 1400w,
+                        assets/images/gavan@2x.webp 1920w"
+                sizes="(min-width: 100rem) 949px, (min-width: 64rem) calc(60vw - 11px), 90vw">
+              <img class="project__image project__image--gavan" src="assets/images/gavan.png"
+                srcset="assets/images/gavan.png 960w, assets/images/gavan@2x.png 1920w"
+                sizes="(min-width: 100rem) 949px, (min-width: 64rem) calc(60vw - 11px), 90vw"
+                width="960" height="644" loading="lazy" decoding="async"
+                alt="Интерьер квартиры в современном минимализме — проект Тихая гавань">
+            </picture>
+          </figure>
+          <div class="project__info">
+            <h3 class="project__title">Тихая гавань</h3>
+            <dl class="project__facts">
+              <div><dt>Объект</dt><dd>Квартира</dd></div>
+              <div><dt>Площадь</dt><dd>86&nbsp;м²</dd></div>
+              <div><dt>Стиль</dt><dd>Современный минимализм</dd></div>
+            </dl>
+            <p>Почти всё хранение убрано в&nbsp;стены, чтобы главным в&nbsp;гостиной осталось окно. Вдоль него идёт длинная скамья: здесь читают, пьют кофе и&nbsp;смотрят на&nbsp;воду.</p>
+          </div>
+        </article>
+
+        <article class="project project--right grid" data-reveal>
+          <figure class="media media--classic project__media">
+            <!-- Кадр 16:9 обрезается до 4:3, поэтому sizes в 1,34 раза шире самой карточки -->
+            <picture>
+              <source type="image/webp"
+                srcset="assets/images/sosen-960.webp 960w,
+                        assets/images/sosen.webp 1240w,
+                        assets/images/sosen-1800.webp 1800w,
+                        assets/images/sosen@2x.webp 2480w"
+                sizes="(min-width: 100rem) 1111px, (min-width: 64rem) calc(70.5vw - 18px), 121vw">
+              <img class="project__image project__image--sosen" src="assets/images/sosen.png"
+                srcset="assets/images/sosen.png 1240w, assets/images/sosen@2x.png 2480w"
+                sizes="(min-width: 100rem) 1111px, (min-width: 64rem) calc(70.5vw - 18px), 121vw"
+                width="1240" height="692" loading="lazy" decoding="async"
+                alt="Интерьер загородного дома среди сосен — проект Дом у сосен">
+            </picture>
+          </figure>
+          <div class="project__info">
+            <h3 class="project__title">Дом у&nbsp;сосен</h3>
+            <dl class="project__facts">
+              <div><dt>Объект</dt><dd>Загородный дом</dd></div>
+              <div><dt>Площадь</dt><dd>180&nbsp;м²</dd></div>
+              <div><dt>Стиль</dt><dd>Природные материалы</dd></div>
+            </dl>
+            <p>Интерьер продолжает лес за&nbsp;окном: тёплое дерево, шероховатый камень, некрашеный лён. Гостиная открыта до&nbsp;конька крыши, а&nbsp;спальни сделаны намеренно камерными.</p>
+          </div>
+        </article>
+
+        <article class="project project--wide grid" data-reveal>
+          <figure class="media media--panorama project__media">
+            <picture>
+              <source type="image/webp"
+                srcset="assets/images/vnutri-640.webp 640w,
+                        assets/images/vnutri-960.webp 960w,
+                        assets/images/vnutri.webp 1264w,
+                        assets/images/vnutri-1800.webp 1800w,
+                        assets/images/vnutri@2x.webp 2528w"
+                sizes="(min-width: 100rem) 1440px, (min-width: 48rem) 90vw, 101vw">
+              <img class="project__image project__image--vnutri" src="assets/images/vnutri.png"
+                srcset="assets/images/vnutri.png 1264w, assets/images/vnutri@2x.png 2528w"
+                sizes="(min-width: 100rem) 1440px, (min-width: 48rem) 90vw, 101vw"
+                width="1264" height="848" loading="lazy" decoding="async"
+                alt="Интерьер квартиры в современной классике — проект Свет внутри">
+            </picture>
+          </figure>
+          <div class="project__info">
+            <h3 class="project__title">Свет внутри</h3>
+            <dl class="project__facts">
+              <div><dt>Объект</dt><dd>Квартира</dd></div>
+              <div><dt>Площадь</dt><dd>112&nbsp;м²</dd></div>
+              <div><dt>Стиль</dt><dd>Современная классика</dd></div>
+            </dl>
+            <p>Высокие проёмы выстроены в&nbsp;одну линию, поэтому дневной свет проходит квартиру насквозь. Молдинги держат ритм стен, а&nbsp;мебель простых форм не&nbsp;спорит с&nbsp;ними.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Этапы работы -->
+    <section class="section section--line process" id="process" aria-labelledby="process-title">
+      <div class="container grid">
+        <h2 class="process__title" id="process-title">От&nbsp;идеи до&nbsp;пространства, в&nbsp;котором хочется жить</h2>
+
+        <ol class="process__list">
+          <li class="step" data-reveal>
+            <span class="step__number" aria-hidden="true">01</span>
+            <div>
+              <h3>Знакомство и&nbsp;обсуждение задачи</h3>
+              <p>Говорим о&nbsp;вашем образе жизни, сроках и&nbsp;бюджете. Вместе формулируем, что должно измениться.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__number" aria-hidden="true">02</span>
+            <div>
+              <h3>Замеры и&nbsp;планировочные решения</h3>
+              <p>Обмеряем помещение и&nbsp;предлагаем варианты планировки, чтобы вы могли сравнить сценарии.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__number" aria-hidden="true">03</span>
+            <div>
+              <h3>Разработка концепции и&nbsp;дизайн-проекта</h3>
+              <p>Определяем характер интерьера, палитру и&nbsp;материалы, затем готовим визуализации и&nbsp;чертежи.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__number" aria-hidden="true">04</span>
+            <div>
+              <h3>Комплектация и&nbsp;сопровождение реализации</h3>
+              <p>Подбираем мебель, свет и&nbsp;отделку, следим за&nbsp;поставками и&nbsp;за&nbsp;тем, чтобы работы шли по&nbsp;проекту.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__number" aria-hidden="true">05</span>
+            <div>
+              <h3>Финальные детали и&nbsp;завершение проекта</h3>
+              <p>Расставляем мебель, настраиваем свет, добавляем текстиль и&nbsp;предметы. Передаём готовое пространство вам.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8. Принципы -->
+    <section class="section section--dark principles" aria-labelledby="principles-title">
+      <div class="container">
+        <h2 class="principles__title" id="principles-title" data-reveal>Красота&nbsp;— <br>в&nbsp;продуманности</h2>
+        <ul class="principles__list grid">
+          <li class="principle" data-reveal>
+            <h3>Функциональность без&nbsp;компромиссов</h3>
+            <p>Каждый предмет отвечает на&nbsp;вопрос «зачем». Если ответа нет, мы оставляем на&nbsp;его месте воздух.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <h3>Материалы, которые хочется ощущать</h3>
+            <p>Выбираем поверхности, к&nbsp;которым приятно прикасаться и&nbsp;которые красиво стареют: дерево, камень, шерсть, лён.</p>
+          </li>
+          <li class="principle" data-reveal>
+            <h3>Эстетика, которая остаётся актуальной</h3>
+            <p>Опираемся на&nbsp;пропорции и&nbsp;свет, а&nbsp;не&nbsp;на&nbsp;тренды сезона. Такой интерьер спокойно меняется вместе с&nbsp;вами.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 9. Отзывы (демонстрационные) -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container grid">
+        <h2 class="reviews__title" id="reviews-title" data-reveal>Отзывы</h2>
+        <p class="reviews__note" data-reveal>Это демонстрационные тексты: заказчики вымышлены, а&nbsp;отзывы написаны для&nbsp;концептуального сайта.</p>
+
+        <figure class="review review--main" data-reveal>
+          <blockquote><p>Нас долго расспрашивали о&nbsp;буднях: кто встаёт первым, где лежат ключи, куда мы ставим сумки. Тогда это казалось мелочами, а&nbsp;теперь именно за&nbsp;них мы любим эту квартиру.</p></blockquote>
+          <figcaption>Анна и&nbsp;Михаил <span>Вымышленные заказчики, «Тихая гавань»</span></figcaption>
+        </figure>
+
+        <div class="reviews__side">
+          <figure class="review" data-reveal>
+            <blockquote><p>Мы хотели дом, который не&nbsp;спорит с&nbsp;лесом. В&nbsp;итоге лес стал частью гостиной.</p></blockquote>
+            <figcaption>Елена <span>Вымышленная заказчица, «Дом у&nbsp;сосен»</span></figcaption>
+          </figure>
+          <figure class="review" data-reveal>
+            <blockquote><p>Я&nbsp;опасался, что классика окажется музейной. Получилось светло, спокойно и&nbsp;очень по-домашнему.</p></blockquote>
+            <figcaption>Дмитрий <span>Вымышленный заказчик, «Свет внутри»</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CTA -->
+    <section class="section section--surface cta" aria-labelledby="cta-title">
+      <div class="container grid">
+        <h2 class="cta__title" id="cta-title" data-reveal>Ваше пространство начинается с&nbsp;идеи</h2>
+        <div class="cta__action" data-reveal>
+          <p class="lead">Расскажите нам о&nbsp;своём будущем интерьере. Мы поможем превратить ваши представления в&nbsp;продуманный проект.</p>
+          <a class="button" href="#request">Обсудить проект</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Контакты и форма -->
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container grid">
+        <div class="contacts__info">
+          <h2 id="contacts-title">Контакты</h2>
+          <p>Коротко опишите объект. Площадь можно указать примерно, детали уточним при разговоре.</p>
+          <dl class="contacts__list">
+            <div><dt>Телефон</dt><dd>Будет добавлен позже</dd></div>
+            <div><dt>Почта</dt><dd>Будет добавлена позже</dd></div>
+            <div><dt>Адрес студии</dt><dd>Будет добавлен позже</dd></div>
+          </dl>
+        </div>
+
+        <!-- Отправка не подключена. Кнопку включает js/main.js -->
+        <form class="form" id="request" aria-label="Заявка на обсуждение проекта" novalidate>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-error">
+            <p class="field__error" id="name-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="contact">Телефон или мессенджер</label>
+            <input id="contact" name="contact" type="text" maxlength="80" required aria-describedby="contact-hint contact-error">
+            <p class="field__hint" id="contact-hint">Номер телефона или имя вида @username</p>
+            <p class="field__error" id="contact-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="object-type">Тип объекта</label>
+            <select id="object-type" name="object-type" required aria-describedby="object-type-error">
+              <option value="">Выберите вариант</option>
+              <option>Квартира</option>
+              <option>Загородный дом</option>
+              <option>Коммерческое помещение</option>
+              <option>Другое</option>
+            </select>
+            <p class="field__error" id="object-type-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="area">Площадь помещения, м²</label>
+            <input id="area" name="area" type="text" inputmode="decimal" maxlength="8" required aria-describedby="area-error">
+            <p class="field__error" id="area-error"></p>
+          </div>
+
+          <div class="field field--wide">
+            <label for="comment">Комментарий <span class="field__optional">(необязательно)</span></label>
+            <textarea id="comment" name="comment" rows="4" maxlength="2000"></textarea>
+          </div>
+
+          <div class="field field--wide field--check">
+            <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-hint consent-error">
+            <label for="consent">Согласие на&nbsp;обработку персональных данных</label>
+            <p class="field__hint" id="consent-hint">Демонстрационный пункт: сайт не&nbsp;собирает и&nbsp;не&nbsp;передаёт данные.</p>
+            <p class="field__error" id="consent-error"></p>
+          </div>
+
+          <div class="field--wide form__footer">
+            <button class="button" type="submit" disabled>Проверить заявку</button>
+            <p class="form__status" role="status"></p>
+            <noscript><p>Для проверки формы включите JavaScript.</p></noscript>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. Footer -->
+  <footer class="site-footer">
+    <div class="container grid">
+      <div class="site-footer__about">
+        <a class="brand" href="#top" aria-label="ATELIER NORD, в начало страницы">
+          <span class="brand__name">ATELIER NORD</span>
+          <span class="brand__caption">INTERIOR DESIGN STUDIO</span>
+        </a>
+        <p>Студия дизайна интерьеров. Проектируем квартиры и&nbsp;загородные дома, в&nbsp;которых удобно жить каждый день.</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <ul>
+          <li><a href="#about">О студии</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#portfolio">Портфолио</a></li>
+          <li><a href="#process">Этапы работы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__contacts">
+        <p>Телефон, почта и&nbsp;адрес появятся после запуска. Пока можно посмотреть <a href="#request">форму заявки</a>.</p>
+      </div>
+
+      <p class="site-footer__legal">© <span data-year>2026</span> ATELIER NORD. Концептуальный проект, студия вымышлена.</p>
+    </div>
+  </footer>
+</body>
+</html>
