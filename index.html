@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ATELIER NORD — студия дизайна интерьеров</title>
   <meta name="description" content="Студия ATELIER NORD создаёт современные интерьеры квартир и домов: дизайн-проект, комплектация, авторский надзор и консультации.">
-  <meta name="theme-color" content="#f4f0e8">
+  <meta name="theme-color" content="#f5f5f2">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
@@ -13,11 +13,11 @@
   <meta property="og:title" content="ATELIER NORD — студия дизайна интерьеров">
   <meta property="og:description" content="Современные интерьеры, в которых эстетика встречается с функциональностью.">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2326282a' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%23f4f0e8' stroke-width='2.5' d='M10 23V9l12 14V9'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2322362d' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%23f5f5f2' stroke-width='2.5' d='M10 23V9l12 14V9'/%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..600&amp;family=Playfair+Display:ital,wght@0,400;1,400&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
 
   <!-- Класс js включает мобильное меню; без JavaScript навигация видна всегда -->
@@ -47,7 +47,7 @@
         <a class="button site-nav__cta" href="#request">Обсудить проект</a>
       </nav>
 
-      <a class="button button--small site-header__cta" href="#request">Обсудить проект</a>
+      <a class="button button--outline site-header__cta" href="#request">Обсудить проект</a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="menu-toggle__label">Меню</span>
@@ -58,47 +58,27 @@
 
   <main id="main" tabindex="-1">
 
-    <!--
-      КАК ЗАМЕНИТЬ ЗАГЛУШКУ НА ФОТОГРАФИЮ
-      Внутри каждого <figure class="media"> лежит закомментированный <img>.
-      Раскомментируйте его и удалите соседний <div class="media__placeholder">.
-      Пропорции и кадрирование уже заданы в CSS.
-    -->
-
     <!-- 2. Hero -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container grid hero__grid">
-        <h1 class="hero__title" id="hero-title">Пространство, <br>где хочется быть</h1>
-
-        <div class="hero__intro">
+      <div class="hero__grid">
+        <div class="hero__text">
+          <h1 class="hero__title" id="hero-title">Пространство, <br>где хочется <br><em>быть</em></h1>
           <p class="lead">Создаём современные интерьеры, в которых эстетика встречается с&nbsp;функциональностью. Продумываем каждую деталь&nbsp;— от&nbsp;планировки до&nbsp;последнего акцента.</p>
           <a class="button" href="#request">Обсудить проект</a>
         </div>
 
-        <figure class="media media--hero hero__media">
-          <!-- <img src="assets/images/hero.jpg" width="1800" height="1200" alt="Светлая гостиная с окном в пол и низким диваном" fetchpriority="high"> -->
-          <div class="media__placeholder" role="img" aria-label="Заглушка: главное изображение проекта">
-            <svg class="drawing" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-              <path class="d-floor" d="M0 656h1200v144H0z"/>
-              <path class="d-light" d="M690 170h230l90 330H780z"/>
-              <path class="d-light d-line" d="M120 96h430v560H120z"/>
-              <path class="d-line" d="M263 96v560M407 96v560M120 220h430"/>
-              <path class="d-tone d-line" d="M550 80h70v576h-70z"/>
-              <path class="d-line" d="M567 80v576M585 80v576M602 80v576M90 80h560"/>
-              <path class="d-light" d="M120 656h430l110 144H230z"/>
-              <path class="d-line" d="M860 0v226"/>
-              <path class="d-dark" d="M790 290a70 64 0 0 1 140 0z"/>
-              <path class="d-paper d-line" d="M690 478h400v100H690z"/>
-              <path class="d-line" d="M890 478v72"/>
-              <path class="d-paper d-line" d="M690 550h400v70H690z"/>
-              <path class="d-paper d-line" d="M654 524h36v110h-36zM1090 524h36v110h-36z"/>
-              <path class="d-line" d="M666 634v22M1114 634v22M690 620h400"/>
-              <path class="d-dark" d="M740 636h210v9H740z"/>
-              <path class="d-line" d="M760 645v55M930 645v55"/>
-              <path class="d-line" d="M0 656h120M620 656h34M1126 656h74"/>
-            </svg>
-            <span class="media__label">Главное изображение проекта</span>
-          </div>
+        <!-- sizes шире самого блока: кадр 16:9 обрезается по бокам -->
+        <figure class="media hero__media">
+          <picture>
+            <source type="image/webp"
+              srcset="assets/images/hero-800.webp 800w,
+                      assets/images/hero-1200.webp 1200w,
+                      assets/images/hero-1600.webp 1600w,
+                      assets/images/hero.webp 2048w"
+              sizes="(min-width: 64rem) 82vw, 136vw">
+            <img src="assets/images/hero.png" width="2048" height="1152" fetchpriority="high" decoding="async"
+              alt="Светлая гостиная с окнами в пол, каминным порталом из камня и низким диваном">
+          </picture>
         </figure>
       </div>
     </section>
@@ -127,30 +107,23 @@
     </section>
 
     <!-- 4. О студии -->
-    <section class="section section--line about" id="about" aria-labelledby="about-title">
-      <div class="container grid">
-        <h2 class="about__title" id="about-title" data-reveal>Мы проектируем не&nbsp;просто интерьеры. Мы&nbsp;создаём среду для&nbsp;жизни</h2>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <figure class="media about__media">
+        <picture>
+          <source type="image/webp"
+            srcset="assets/images/aboutstudio-800.webp 800w,
+                    assets/images/aboutstudio-1200.webp 1200w,
+                    assets/images/aboutstudio-1600.webp 1600w,
+                    assets/images/aboutstudio.webp 2048w"
+            sizes="(min-width: 64rem) 118vw, 126vw">
+          <img src="assets/images/aboutstudio.png" width="2048" height="1152" loading="lazy" decoding="async"
+            alt="Лестница с каменными ступенями и гнутым дубовым поручнем в утреннем свете">
+        </picture>
+      </figure>
 
-        <figure class="media media--portrait about__media" data-reveal>
-          <!-- <img src="assets/images/founder.jpg" width="1200" height="1500" alt="Основатель студии ATELIER NORD в мастерской" loading="lazy"> -->
-          <div class="media__placeholder" role="img" aria-label="Заглушка: портрет основателя студии">
-            <svg class="drawing" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-              <path class="d-floor" d="M0 850h800v150H0z"/>
-              <path class="d-light" d="M90 90h250l150 520H240z"/>
-              <path class="d-paper d-line" d="M180 170h190v250H180zM410 170h230v160H410z"/>
-              <path class="d-line" d="M205 200h140v110h-60v80h-80zM285 200v60M205 310h50M435 295v-60l90-45 90 45v60zM500 295v-40h50v40"/>
-              <path class="d-dark" d="M120 570h560v14H120z"/>
-              <path class="d-line" d="M150 584l-20 266M650 584l20 266M144 660h512"/>
-              <path class="d-paper d-line" d="M280 556h220v14H280z"/>
-              <path class="d-line" d="M610 570V430l-90-60M590 570h40"/>
-              <path class="d-dark" d="M535 352l-62 32 26 44z"/>
-              <path class="d-tone d-line" d="M330 700h140v16H330z"/>
-              <path class="d-line" d="M345 716l-22 134M455 716l22 134M334 790h132"/>
-              <path class="d-line" d="M0 850h800"/>
-            </svg>
-            <span class="media__label">Портрет основателя студии</span>
-          </div>
-        </figure>
+      <div class="about__body">
+        <p class="rubric">О студии</p>
+        <h2 class="about__title" id="about-title" data-reveal>Мы проектируем не&nbsp;просто интерьеры. Мы&nbsp;создаём среду для&nbsp;жизни</h2>
 
         <div class="about__text" data-reveal>
           <p class="lead">Хороший интерьер не&nbsp;требует к&nbsp;себе внимания каждую минуту. В&nbsp;нём удобно готовить завтрак, принимать гостей и&nbsp;оставаться в&nbsp;тишине.</p>
@@ -162,7 +135,7 @@
     </section>
 
     <!-- 5. Услуги -->
-    <section class="section section--surface services" id="services" aria-labelledby="services-title">
+    <section class="section services" id="services" aria-labelledby="services-title">
       <div class="container grid">
         <h2 class="services__title" id="services-title" data-reveal>Услуги</h2>
         <p class="services__text" data-reveal>Можно доверить нам весь путь или подключить студию на&nbsp;одном этапе.</p>
@@ -193,145 +166,157 @@
     </section>
 
     <!-- 6. Портфолио -->
-    <section class="section portfolio" id="portfolio" aria-labelledby="portfolio-title">
+    <section class="section section--stone portfolio" id="portfolio" aria-labelledby="portfolio-title">
       <div class="container">
+        <p class="rubric">Портфолио</p>
         <h2 class="portfolio__title" id="portfolio-title" data-reveal>Пространства с&nbsp;характером</h2>
 
-        <article class="project project--left grid" data-reveal>
-          <figure class="media media--landscape project__media">
-            <picture>
-              <source type="image/webp"
-                srcset="assets/images/gavan-640.webp 640w,
-                        assets/images/gavan.webp 960w,
-                        assets/images/gavan-1400.webp 1400w,
-                        assets/images/gavan@2x.webp 1920w"
-                sizes="(min-width: 100rem) 949px, (min-width: 64rem) calc(60vw - 11px), 90vw">
-              <img class="project__image project__image--gavan" src="assets/images/gavan.png"
-                srcset="assets/images/gavan.png 960w, assets/images/gavan@2x.png 1920w"
-                sizes="(min-width: 100rem) 949px, (min-width: 64rem) calc(60vw - 11px), 90vw"
-                width="960" height="644" loading="lazy" decoding="async"
-                alt="Интерьер квартиры в современном минимализме — проект Тихая гавань">
-            </picture>
-          </figure>
-          <div class="project__info">
-            <h3 class="project__title">Тихая гавань</h3>
-            <dl class="project__facts">
-              <div><dt>Объект</dt><dd>Квартира</dd></div>
-              <div><dt>Площадь</dt><dd>86&nbsp;м²</dd></div>
-              <div><dt>Стиль</dt><dd>Современный минимализм</dd></div>
-            </dl>
-            <p>Почти всё хранение убрано в&nbsp;стены, чтобы главным в&nbsp;гостиной осталось окно. Вдоль него идёт длинная скамья: здесь читают, пьют кофе и&nbsp;смотрят на&nbsp;воду.</p>
-          </div>
-        </article>
+        <div class="projects grid">
+          <article class="project project--first" data-reveal>
+            <figure class="media media--landscape project__media">
+              <picture>
+                <source type="image/webp"
+                  srcset="assets/images/gavan-640.webp 640w,
+                          assets/images/gavan.webp 960w,
+                          assets/images/gavan-1400.webp 1400w,
+                          assets/images/gavan@2x.webp 1920w"
+                  sizes="(min-width: 100rem) 827px, (min-width: 64rem) calc(52.5vw - 13px), 90vw">
+                <img class="project__image project__image--gavan" src="assets/images/gavan.png"
+                  srcset="assets/images/gavan.png 960w, assets/images/gavan@2x.png 1920w"
+                  sizes="(min-width: 100rem) 827px, (min-width: 64rem) calc(52.5vw - 13px), 90vw"
+                  width="960" height="644" loading="lazy" decoding="async"
+                  alt="Интерьер квартиры в современном минимализме — проект Тихая гавань">
+              </picture>
+            </figure>
+            <div class="project__info">
+              <h3 class="project__title">Тихая гавань</h3>
+              <dl class="project__facts">
+                <div><dt>Объект</dt><dd>Квартира</dd></div>
+                <div><dt>Площадь</dt><dd>86&nbsp;м²</dd></div>
+                <div><dt>Стиль</dt><dd>Современный минимализм</dd></div>
+              </dl>
+              <p>Почти всё хранение убрано в&nbsp;стены, чтобы главным в&nbsp;гостиной осталось окно. Вдоль него идёт длинная скамья: здесь читают, пьют кофе и&nbsp;смотрят на&nbsp;воду.</p>
+            </div>
+          </article>
 
-        <article class="project project--right grid" data-reveal>
-          <figure class="media media--classic project__media">
-            <!-- Кадр 16:9 обрезается до 4:3, поэтому sizes в 1,34 раза шире самой карточки -->
-            <picture>
-              <source type="image/webp"
-                srcset="assets/images/sosen-960.webp 960w,
-                        assets/images/sosen.webp 1240w,
-                        assets/images/sosen-1800.webp 1800w,
-                        assets/images/sosen@2x.webp 2480w"
-                sizes="(min-width: 100rem) 1111px, (min-width: 64rem) calc(70.5vw - 18px), 121vw">
-              <img class="project__image project__image--sosen" src="assets/images/sosen.png"
-                srcset="assets/images/sosen.png 1240w, assets/images/sosen@2x.png 2480w"
-                sizes="(min-width: 100rem) 1111px, (min-width: 64rem) calc(70.5vw - 18px), 121vw"
-                width="1240" height="692" loading="lazy" decoding="async"
-                alt="Интерьер загородного дома среди сосен — проект Дом у сосен">
-            </picture>
-          </figure>
-          <div class="project__info">
-            <h3 class="project__title">Дом у&nbsp;сосен</h3>
-            <dl class="project__facts">
-              <div><dt>Объект</dt><dd>Загородный дом</dd></div>
-              <div><dt>Площадь</dt><dd>180&nbsp;м²</dd></div>
-              <div><dt>Стиль</dt><dd>Природные материалы</dd></div>
-            </dl>
-            <p>Интерьер продолжает лес за&nbsp;окном: тёплое дерево, шероховатый камень, некрашеный лён. Гостиная открыта до&nbsp;конька крыши, а&nbsp;спальни сделаны намеренно камерными.</p>
-          </div>
-        </article>
+          <article class="project project--second" data-reveal>
+            <figure class="media media--classic project__media">
+              <!-- Кадр 16:9 обрезается до 4:3, поэтому sizes в 1,34 раза шире самой карточки -->
+              <picture>
+                <source type="image/webp"
+                  srcset="assets/images/sosen-960.webp 960w,
+                          assets/images/sosen.webp 1240w,
+                          assets/images/sosen-1800.webp 1800w,
+                          assets/images/sosen@2x.webp 2480w"
+                  sizes="(min-width: 100rem) 781px, (min-width: 64rem) calc(50.4vw - 25px), 121vw">
+                <img class="project__image project__image--sosen" src="assets/images/sosen.png"
+                  srcset="assets/images/sosen.png 1240w, assets/images/sosen@2x.png 2480w"
+                  sizes="(min-width: 100rem) 781px, (min-width: 64rem) calc(50.4vw - 25px), 121vw"
+                  width="1240" height="692" loading="lazy" decoding="async"
+                  alt="Интерьер загородного дома среди сосен — проект Дом у сосен">
+              </picture>
+            </figure>
+            <div class="project__info">
+              <h3 class="project__title">Дом у&nbsp;сосен</h3>
+              <dl class="project__facts">
+                <div><dt>Объект</dt><dd>Загородный дом</dd></div>
+                <div><dt>Площадь</dt><dd>180&nbsp;м²</dd></div>
+                <div><dt>Стиль</dt><dd>Природные материалы</dd></div>
+              </dl>
+              <p>Интерьер продолжает лес за&nbsp;окном: тёплое дерево, шероховатый камень, некрашеный лён. Гостиная открыта до&nbsp;конька крыши, а&nbsp;спальни сделаны намеренно камерными.</p>
+            </div>
+          </article>
 
-        <article class="project project--wide grid" data-reveal>
-          <figure class="media media--panorama project__media">
-            <picture>
-              <source type="image/webp"
-                srcset="assets/images/vnutri-640.webp 640w,
-                        assets/images/vnutri-960.webp 960w,
-                        assets/images/vnutri.webp 1264w,
-                        assets/images/vnutri-1800.webp 1800w,
-                        assets/images/vnutri@2x.webp 2528w"
-                sizes="(min-width: 100rem) 1440px, (min-width: 48rem) 90vw, 101vw">
-              <img class="project__image project__image--vnutri" src="assets/images/vnutri.png"
-                srcset="assets/images/vnutri.png 1264w, assets/images/vnutri@2x.png 2528w"
-                sizes="(min-width: 100rem) 1440px, (min-width: 48rem) 90vw, 101vw"
-                width="1264" height="848" loading="lazy" decoding="async"
-                alt="Интерьер квартиры в современной классике — проект Свет внутри">
-            </picture>
-          </figure>
-          <div class="project__info">
-            <h3 class="project__title">Свет внутри</h3>
-            <dl class="project__facts">
-              <div><dt>Объект</dt><dd>Квартира</dd></div>
-              <div><dt>Площадь</dt><dd>112&nbsp;м²</dd></div>
-              <div><dt>Стиль</dt><dd>Современная классика</dd></div>
-            </dl>
-            <p>Высокие проёмы выстроены в&nbsp;одну линию, поэтому дневной свет проходит квартиру насквозь. Молдинги держат ритм стен, а&nbsp;мебель простых форм не&nbsp;спорит с&nbsp;ними.</p>
-          </div>
-        </article>
+          <article class="project project--third" data-reveal>
+            <figure class="media media--landscape project__media">
+              <picture>
+                <source type="image/webp"
+                  srcset="assets/images/vnutri-640.webp 640w,
+                          assets/images/vnutri-960.webp 960w,
+                          assets/images/vnutri.webp 1264w,
+                          assets/images/vnutri-1800.webp 1800w,
+                          assets/images/vnutri@2x.webp 2528w"
+                  sizes="(min-width: 100rem) 949px, (min-width: 64rem) calc(60vw - 11px), 90vw">
+                <img class="project__image project__image--vnutri" src="assets/images/vnutri.png"
+                  srcset="assets/images/vnutri.png 1264w, assets/images/vnutri@2x.png 2528w"
+                  sizes="(min-width: 100rem) 949px, (min-width: 64rem) calc(60vw - 11px), 90vw"
+                  width="1264" height="848" loading="lazy" decoding="async"
+                  alt="Интерьер квартиры в современной классике — проект Свет внутри">
+              </picture>
+            </figure>
+            <div class="project__info">
+              <h3 class="project__title">Свет внутри</h3>
+              <dl class="project__facts">
+                <div><dt>Объект</dt><dd>Квартира</dd></div>
+                <div><dt>Площадь</dt><dd>112&nbsp;м²</dd></div>
+                <div><dt>Стиль</dt><dd>Современная классика</dd></div>
+              </dl>
+              <p>Высокие проёмы выстроены в&nbsp;одну линию, поэтому дневной свет проходит квартиру насквозь. Молдинги держат ритм стен, а&nbsp;мебель простых форм не&nbsp;спорит с&nbsp;ними.</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- 7. Этапы работы -->
-    <section class="section section--line process" id="process" aria-labelledby="process-title">
+    <section class="section process" id="process" aria-labelledby="process-title">
       <div class="container grid">
-        <h2 class="process__title" id="process-title">От&nbsp;идеи до&nbsp;пространства, в&nbsp;котором хочется жить</h2>
+        <div class="process__head">
+          <p class="rubric">Этапы работы</p>
+          <h2 id="process-title">От&nbsp;идеи до&nbsp;пространства, в&nbsp;котором хочется жить</h2>
+        </div>
 
         <ol class="process__list">
           <li class="step" data-reveal>
             <span class="step__number" aria-hidden="true">01</span>
-            <div>
-              <h3>Знакомство и&nbsp;обсуждение задачи</h3>
-              <p>Говорим о&nbsp;вашем образе жизни, сроках и&nbsp;бюджете. Вместе формулируем, что должно измениться.</p>
-            </div>
+            <h3>Знакомство и&nbsp;обсуждение задачи</h3>
+            <p>Говорим о&nbsp;вашем образе жизни, сроках и&nbsp;бюджете. Вместе формулируем, что должно измениться.</p>
           </li>
           <li class="step" data-reveal>
             <span class="step__number" aria-hidden="true">02</span>
-            <div>
-              <h3>Замеры и&nbsp;планировочные решения</h3>
-              <p>Обмеряем помещение и&nbsp;предлагаем варианты планировки, чтобы вы могли сравнить сценарии.</p>
-            </div>
+            <h3>Замеры и&nbsp;планировочные решения</h3>
+            <p>Обмеряем помещение и&nbsp;предлагаем варианты планировки, чтобы вы могли сравнить сценарии.</p>
           </li>
           <li class="step" data-reveal>
             <span class="step__number" aria-hidden="true">03</span>
-            <div>
-              <h3>Разработка концепции и&nbsp;дизайн-проекта</h3>
-              <p>Определяем характер интерьера, палитру и&nbsp;материалы, затем готовим визуализации и&nbsp;чертежи.</p>
-            </div>
+            <h3>Разработка концепции и&nbsp;дизайн-проекта</h3>
+            <p>Определяем характер интерьера, палитру и&nbsp;материалы, затем готовим визуализации и&nbsp;чертежи.</p>
           </li>
           <li class="step" data-reveal>
             <span class="step__number" aria-hidden="true">04</span>
-            <div>
-              <h3>Комплектация и&nbsp;сопровождение реализации</h3>
-              <p>Подбираем мебель, свет и&nbsp;отделку, следим за&nbsp;поставками и&nbsp;за&nbsp;тем, чтобы работы шли по&nbsp;проекту.</p>
-            </div>
+            <h3>Комплектация и&nbsp;сопровождение реализации</h3>
+            <p>Подбираем мебель, свет и&nbsp;отделку, следим за&nbsp;поставками и&nbsp;за&nbsp;тем, чтобы работы шли по&nbsp;проекту.</p>
           </li>
           <li class="step" data-reveal>
             <span class="step__number" aria-hidden="true">05</span>
-            <div>
-              <h3>Финальные детали и&nbsp;завершение проекта</h3>
-              <p>Расставляем мебель, настраиваем свет, добавляем текстиль и&nbsp;предметы. Передаём готовое пространство вам.</p>
-            </div>
+            <h3>Финальные детали и&nbsp;завершение проекта</h3>
+            <p>Расставляем мебель, настраиваем свет, добавляем текстиль и&nbsp;предметы. Передаём готовое пространство вам.</p>
           </li>
         </ol>
       </div>
     </section>
 
     <!-- 8. Принципы -->
-    <section class="section section--dark principles" aria-labelledby="principles-title">
-      <div class="container">
+    <section class="section section--stone principles" aria-labelledby="principles-title">
+      <div class="container grid">
         <h2 class="principles__title" id="principles-title" data-reveal>Красота&nbsp;— <br>в&nbsp;продуманности</h2>
-        <ul class="principles__list grid">
+        <figure class="principles__figure" data-reveal>
+          <div class="media media--classic">
+            <picture>
+              <source type="image/webp"
+                srcset="assets/images/princips-800.webp 800w,
+                        assets/images/princips-1200.webp 1200w,
+                        assets/images/princips-1600.webp 1600w,
+                        assets/images/princips.webp 2048w"
+                sizes="(min-width: 100rem) 940px, (min-width: 64rem) 58vw, 121vw">
+              <img src="assets/images/princips.png" width="2048" height="1152" loading="lazy" decoding="async"
+                alt="Плита травертина, льняная ткань, дубовый брус и керамическая чаша">
+            </picture>
+          </div>
+          <figcaption>Травертин, лён, дуб, керамика</figcaption>
+        </figure>
+
+        <ul class="principles__list">
           <li class="principle" data-reveal>
             <h3>Функциональность без&nbsp;компромиссов</h3>
             <p>Каждый предмет отвечает на&nbsp;вопрос «зачем». Если ответа нет, мы оставляем на&nbsp;его месте воздух.</p>
@@ -373,7 +358,7 @@
     </section>
 
     <!-- 10. CTA -->
-    <section class="section section--surface cta" aria-labelledby="cta-title">
+    <section class="section section--pine cta" aria-labelledby="cta-title">
       <div class="container grid">
         <h2 class="cta__title" id="cta-title" data-reveal>Ваше пространство начинается с&nbsp;идеи</h2>
         <div class="cta__action" data-reveal>
@@ -384,7 +369,20 @@
     </section>
 
     <!-- 11. Контакты и форма -->
-    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+    <section class="section--pine contacts" id="contacts" aria-labelledby="contacts-title">
+      <figure class="media contacts__media">
+        <picture>
+          <source type="image/webp"
+            srcset="assets/images/contacts-800.webp 800w,
+                    assets/images/contacts-1200.webp 1200w,
+                    assets/images/contacts-1600.webp 1600w,
+                    assets/images/contacts.webp 2048w"
+            sizes="(min-width: 48rem) 100vw, 134vw">
+          <img src="assets/images/contacts.png" width="2048" height="1152" loading="lazy" decoding="async"
+            alt="Гостиная с изогнутым диваном и раздвижными окнами в сад">
+        </picture>
+      </figure>
+
       <div class="container grid">
         <div class="contacts__info">
           <h2 id="contacts-title">Контакты</h2>
