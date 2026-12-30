@@ -6,7 +6,7 @@
 
 Откройте `index.html` в браузере. Если удобнее локальный сервер, подойдёт расширение Live Server для VS Code.
 
-Шрифты Playfair Display и Geologica загружаются с Google Fonts. Без интернета сайт покажет системный шрифт.
+Шрифты Playfair Display и Geologica лежат в `assets/fonts/` вместе с лицензиями (SIL Open Font License). Сайт не обращается к серверам Google и работает без интернета.
 
 ## Структура
 
@@ -14,6 +14,7 @@
 index.html        разметка и тексты
 css/style.css     стили; цвета, размеры и отступы — в :root
 js/main.js        меню, появление блоков, проверка формы
+assets/fonts/     шрифты и их лицензии
 assets/images/    фотографии
 ```
 
